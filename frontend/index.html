@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <title>ChatBot IA Educativo</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+<div class="app">
+
+  <!-- SIDEBAR -->
+  <div class="sidebar">
+    <h3>🤖 ChatBot IA</h3>
+
+    <button onclick="newChat()">+ Nuevo chat</button>
+
+    <div id="history"></div>
+  </div>
+
+  <!-- CHAT -->
+  <div class="chat">
+
+    <div class="chat-header">
+      Asistente Académico IA
+    </div>
+
+    <div id="messages" class="messages"></div>
+
+    <div class="input-area">
+      <input id="input" type="text" placeholder="Escribe tu pregunta...">
+      <button onclick="sendMessage()">Enviar</button>
+    </div>
+
+  </div>
+
+</div>
+
+<script src="js/chat.js"></script>
+
+</body>
+</html>
